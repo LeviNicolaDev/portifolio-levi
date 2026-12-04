@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Levi Nicola | Desenvolvedor Fullstack</title>
+  <meta name="description" content="Levi Nicola, desenvolvedor fullstack. 2,5 anos colocando software em produção em empresas como Cemig, Gasmig, AASP e Profarma." />
+  <meta name="theme-color" content="#0a0705" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><i></i></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__left">
+      <a href="#capacidade" class="pill">Capacidade <span class="pill__ico">+</span></a>
+      <span class="nav__dots" aria-hidden="true"><i></i><i></i></span>
+      <a href="#projetos" class="pill">Projetos
+        <svg class="pill__svg" viewBox="0 0 24 24"><path d="M5 7v4a3 3 0 0 0 3 3h11M15 10l4 4-4 4"/></svg>
+      </a>
+    </div>
+    <a href="#home" class="nav__logo">Levi<span>.</span>Nicola</a>
+    <div class="nav__right">
+      <button class="pill nav__menu" aria-expanded="false" aria-controls="menu">Menu
+        <span class="pill__round"><svg viewBox="0 0 24 24"><path d="M7 9h10M7 12h10M7 15h10"/></svg></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__panel">
+      <nav>
+        <a href="#home"><span>01</span>Início</a>
+        <a href="#sobre"><span>02</span>Sobre</a>
+        <a href="#capacidade"><span>03</span>Capacidade</a>
+        <a href="#experiencia"><span>04</span>Experiência</a>
+        <a href="#projetos"><span>05</span>Projetos</a>
+        <a href="#contato"><span>06</span>Contato</a>
+      </nav>
+      <div class="menu__foot">
+        <a href="mailto:contato@levinicola.dev">contato@levinicola.dev</a>
+        <span>Disponível para novos projetos</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= HOME ================= -->
+    <section class="hero" id="home">
+      <div class="hero__frame">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__notch" aria-hidden="true"></div>
+
+        <svg class="hud" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="40,0 960,0 1000,60 1000,540 960,600 40,600 0,540 0,60" />
+        </svg>
+        <span class="hud-tick hud-tick--tl" aria-hidden="true"></span>
+        <span class="hud-tick hud-tick--tr" aria-hidden="true"></span>
+        <span class="hud-tick hud-tick--bl" aria-hidden="true"></span>
+        <span class="hud-tick hud-tick--br" aria-hidden="true"></span>
+
+        <div class="hero__word" aria-hidden="true"><span>FULLSTACK</span></div>
+        <div class="hero__orb" aria-hidden="true"><canvas id="orb"></canvas></div>
+
+        <aside class="rail-left" aria-hidden="true">
+          <span>Role para explorar</span>
+          <svg viewBox="0 0 12 24"><path d="M2 8l4 4 4-4M2 14l4 4 4-4"/></svg>
+        </aside>
+
+        <aside class="rail-right" aria-label="Contato rápido">
+          <a href="#" class="is-hot" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 2.8 5.8 3.1 5.8 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.6c.6-1 1.9-1.9 3.6-1.9 3 0 3.4 2 3.4 4.6V20h-4v-5.8c0-1.4 0-3-1.8-3s-2.2 1.4-2.2 2.9V20h-4z"/></svg></a>
+        </aside>
+
+        <div class="hero__inner">
+          <div class="hero__top">
+            <div class="hero__intro reveal">
+              <span class="tag">Desenvolvedor Fullstack</span>
+              <div class="hero__intro-row">
+                <a href="#sobre" class="btn-round" aria-label="Conhecer"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+                <p>Construído para produção.<br/>Pensado para escalar.</p>
+              </div>
+            </div>
+            <ul class="hero__feats reveal">
+              <li><a href="#capacidade"><span>Front, back, dados <br/>e cloud</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+              <li><a href="#experiencia"><span>Alocado em empresas<br/>de grande porte</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+
+          <div class="hero__bottom">
+            <h1 class="hero__name reveal" aria-label="Levi Nicola">
+              <span class="hero__l1">Levi <em class="hero__badge">Dev <br/>Fullstack</em></span>
+              <span class="hero__l2">Nicola</span>
+            </h1>
+            <div class="hero__cta reveal">
+              <p><strong>Eu faço sistema funcionar.</strong> Front, back, banco, nuvem e fila. Dois anos e meio colocando software em produção na Cemig, Gasmig, AASP e Profarma, onde erro custa caro e ninguém aceita “funciona na minha máquina”.</p>
+              <div class="hero__btns">
+                <a href="#projetos" class="btn">Ver projetos</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__bar reveal">
+            <div class="stats">
+              <div class="stat"><b data-count="2.5" data-dec="1">0</b><sup>anos</sup><span>Em produção</span></div>
+              <div class="stat"><b data-count="45">0</b><sup>+</sup><span>Tecnologias</span></div>
+              <div class="stat"><b data-count="8">0</b><span>Arquiteturas</span></div>
+            </div>
+            <div class="trusted">
+              <span class="trusted__label">Atuou em</span>
+              <ul><li>Cemig</li><li>Gasmig</li><li>AASP</li><li>Profarma</li><li>FATEC</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<div class="content">
+    <div class="band" aria-hidden="true">
+      <div class="band__row" data-dir="-1"><span>Front-end</span><i aria-hidden="true"></i><span class="o">Back-end</span><i aria-hidden="true"></i><span>Dados</span><i aria-hidden="true"></i><span class="o">Cloud</span><i aria-hidden="true"></i><span>Mensageria</span><i aria-hidden="true"></i><span class="o">Observabilidade</span><i aria-hidden="true"></i><span>Front-end</span><i aria-hidden="true"></i><span class="o">Back-end</span><i aria-hidden="true"></i><span>Dados</span></div>
+      <div class="band__row band__row--alt" data-dir="1"><span class="o">Python</span><i aria-hidden="true"></i><span>TypeScript</span><i aria-hidden="true"></i><span class="o">Go</span><i aria-hidden="true"></i><span>C#</span><i aria-hidden="true"></i><span class="o">Kafka</span><i aria-hidden="true"></i><span>Kubernetes</span><i aria-hidden="true"></i><span class="o">React</span><i aria-hidden="true"></i><span>Vue</span><i aria-hidden="true"></i><span class="o">Angular</span><i aria-hidden="true"></i><span>AWS</span></div>
+    </div>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="section about" id="sobre">
+      <div class="about__media reveal">
+        <div class="clip"><div class="media" data-parallax-media><canvas class="silk" data-seed="1.2"></canvas></div></div>
+        <div class="glass about__card">
+          <p>Já peguei sistema legado que ninguém queria mexer e entreguei funcionando. Já subi produto do zero. Já dei aula disso na faculdade.</p>
+          <a href="#experiencia" class="link">Experiência <span class="link__ico"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+        </div>
+      </div>
+      <div class="about__text">
+        <div class="eyebrow reveal"><i></i><span>Sobre</span><b></b><i></i></div>
+        <h2 data-words><span class="acc">Fullstack de verdade,</span> do layout ao deploy.</h2>
+        <p class="reveal">Não sou o dev que só sabe a parte dele. Desenho a arquitetura, escrevo o front, construo a API, modelo o banco, configuro a fila, sobe tudo em container e coloco métrica para saber quando algo vai quebrar antes do usuário perceber.</p>
+        <p class="reveal">Trabalhei alocado em operações de energia, gás, saúde e jurídico, ao lado de desenvolvedores especializados. Também ensino desenvolvimento na FATEC, porque explicar para uma sala inteira é o melhor teste de quem domina o assunto.</p>
+      </div>
+    </section>
+
+    <!-- ================= CAPACIDADE ================= -->
+    <section class="section cap" id="capacidade">
+      <div class="head-row">
+        <div>
+          <div class="eyebrow reveal"><i></i><span>Capacidade</span><b></b><i></i></div>
+          <h2 data-words>A ferramenta certa <br/>para cada problema.</h2>
+        </div>
+        <div class="head-row__side reveal">
+          <p>45 tecnologias usadas em projeto real. Escolho pelo problema, não pela moda.</p>
+          <div class="head-row__icons">
+            <a href="#arquiteturas" class="icon-btn" aria-label="Ver arquiteturas"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></a>
+            <a href="#projetos" class="icon-btn" aria-label="Ver projetos"><svg viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cap__grid" id="capGrid"><!-- JS --></div>
+
+      <div class="arch" id="arquiteturas">
+        <div class="arch__head">
+          <div class="eyebrow reveal"><i></i><span>Arquiteturas</span><b></b><i></i></div>
+          <h3 class="reveal">Sei quando usar <br/><span class="muted">e quando não usar.</span></h3>
+        </div>
+        <ol class="arch__list" id="archList"><!-- JS --></ol>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIÊNCIA ================= -->
+    <section class="section exp" id="experiencia">
+      <div class="exp__aside">
+        <div class="exp__sticky">
+          <div class="eyebrow reveal"><i></i><span>Experiência</span><b></b><i></i></div>
+          <h2 data-words>2,5 anos onde o sistema <span class="acc">não pode parar.</span></h2>
+          <p class="reveal">Alocado em empresas grandes, com processo, auditoria e usuário de verdade do outro lado. Além disso, produtos internos e sala de aula.</p>
+          <div class="exp__media reveal">
+            <div class="media" data-parallax-media><canvas class="silk" data-seed="4.7"></canvas></div>
+            <div class="exp__media-label glass"><b data-count="7">0</b><span>frentes de atuação</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="exp__list" id="expList"><!-- JS --></div>
+    </section>
+
+    <!-- ================= PROJETOS ================= -->
+    <section class="section projects" id="projetos">
+      <div class="head-row">
+        <div>
+          <div class="eyebrow reveal"><i></i><span>Projetos</span><b></b><i></i></div>
+          <h2 data-words>Três problemas, <br/>resolvidos de ponta a ponta.</h2>
+        </div>
+        <p class="head-row__side reveal">Clique em um projeto para ver o desafio, a solução e a stack.</p>
+      </div>
+      <div class="projects__grid" id="projectsGrid"><!-- JS --></div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="contact" id="contato">
+      <div class="contact__cta">
+        <div class="contact__media" aria-hidden="true"><canvas class="silk" data-seed="8.3"></canvas></div>
+        <div class="contact__cta-inner">
+          <div class="eyebrow eyebrow--dark reveal"><i></i><span>Contato</span><b></b><i></i></div>
+          <h2 data-words>Tem um sistema que <br/>precisa funcionar?</h2>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="footer__cols">
+          <div>
+            <a href="#home" class="nav__logo">Levi<span>.</span>Nicola</a>
+            <p class="footer__note">Desenvolvedor fullstack. Disponível para projetos, alocação e consultoria.</p>
+          </div>
+          <div>
+            <h4>Contato</h4>
+            <a href="mailto:contato@levinicola.dev">contato@levinicola.dev</a>
+            <a href="#">WhatsApp</a>
+          </div>
+          <div>
+            <h4>Redes</h4>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Currículo (PDF)</a>
+          </div>
+          <div>
+            <h4>Navegação</h4>
+            <a href="#capacidade">Capacidade</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#projetos">Projetos</a>
+          </div>
+        </div>
+        <div class="footer__word" aria-hidden="true"><span>Levi Nicola</span></div>
+        <div class="footer__base"><span>© 2026 Levi Nicola</span><a href="#home">Voltar ao topo ↑</a></div>
+      </footer>
+    </section>
+  </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <article class="modal__panel">
+      <button class="modal__close" data-close aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="modal__scroll">
+        <div class="modal__media"><canvas class="silk" id="modalSilk"></canvas>
+          <div class="modal__media-meta"><span class="tag tag--glass modal__cat"></span><span class="modal__num"></span></div>
+        </div>
+        <div class="modal__content">
+          <h3 class="modal__title" id="modalTitle"></h3>
+          <p class="modal__sub"></p>
+          <dl class="modal__meta"></dl>
+          <div class="modal__body"></div>
+          <div class="modal__stack"></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
