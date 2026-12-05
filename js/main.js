@@ -59,8 +59,8 @@
       text: "Produtos nascendo da ideia até produção: arquitetura, front, back, infraestrutura e monitoramento." },
     { name: "Times especializados", sector: "Lado a lado com especialistas",
       text: "Code review exigente, decisão técnica compartilhada e padrão alto de entrega com desenvolvedores seniores." },
-    { name: "FATEC", sector: "Ensino superior, docência", accent: true,
-      text: "Professor de desenvolvimento na faculdade. Formar gente nova é o melhor jeito de não ficar parado." },
+    { name: "FATEC", sector: "Ensino superior, discente", accent: true,
+      text: "Aluno formado em Análise e Desenvolvimento de Sistemas." },
   ];
 
   // Conteúdo ilustrativo - substitua pelos projetos reais
